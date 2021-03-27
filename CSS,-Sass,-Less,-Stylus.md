@@ -1,6 +1,3 @@
-
-# CSS/Sass/Less/Stylus
-
 | Prefix   | Snippets                                           |
 | -------- | -------------------------------------------------- |
 | `ai`     | `align-items : flex-start;`                        |
