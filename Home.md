@@ -4,7 +4,7 @@ Snippets collection for a set of different programming languages for faster deve
 
 ### Snippets list:
 - [C](https://github.com/rafamadriz/friendly-snippets/wiki/C)
-- [CSS, Sass, Less, Stylus](https://github.com/rafamadriz/friendly-snippets/wiki/CSS)
-- [HTML, Plug, Jade](https://github.com/rafamadriz/friendly-snippets/wiki/HTML)
+- [CSS, Sass, Less, Stylus](https://github.com/rafamadriz/friendly-snippets/wiki/CSS,-Sass,-Less,-Stylus)
+- [HTML, Plug, Jade](https://github.com/rafamadriz/friendly-snippets/wiki/HTML,-Pug,-Jade)
 - [Javascript, Typescript, Javascriptreact, Typescriptreact](https://github.com/rafamadriz/friendly-snippets/wiki/Javascript,-Typescript,-Javascriptreact,-Typescriptreact)
 - [Python](https://github.com/rafamadriz/friendly-snippets/wiki/Python)
