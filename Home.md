@@ -9,3 +9,4 @@ Snippets collection for a set of different programming languages for faster deve
 - [Javascript, Typescript, Javascriptreact, Typescriptreact](https://github.com/rafamadriz/friendly-snippets/wiki/Javascript,-Typescript,-Javascriptreact,-Typescriptreact)
 - [Vue](https://github.com/rafamadriz/friendly-snippets/wiki/Vue)
 - [Python](https://github.com/rafamadriz/friendly-snippets/wiki/Python)
+- [Markdown](https://github.com/rafamadriz/friendly-snippets/wiki/Markdown)
