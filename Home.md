@@ -3,10 +3,70 @@ Welcome to the friendly-snippets wiki!
 Snippets collection for a set of different programming languages for faster development. This repository has been forked from a couple of VSCode Snippets extensions.
 
 ### Snippets list:
-- [C](https://github.com/rafamadriz/friendly-snippets/wiki/C)
+
+#### Markup Languages
+
 - [CSS, Sass, Less, Stylus](https://github.com/rafamadriz/friendly-snippets/wiki/CSS,-Sass,-Less,-Stylus)
-- [HTML, Plug, Jade](https://github.com/rafamadriz/friendly-snippets/wiki/HTML,-Pug,-Jade)
-- [Javascript, Typescript, Javascriptreact, Typescriptreact](https://github.com/rafamadriz/friendly-snippets/wiki/Javascript,-Typescript,-Javascriptreact,-Typescriptreact)
-- [Vue](https://github.com/rafamadriz/friendly-snippets/wiki/Vue)
-- [Python](https://github.com/rafamadriz/friendly-snippets/wiki/Python)
+- [HTML, Pug, Jade](https://github.com/rafamadriz/friendly-snippets/wiki/HTML,-Pug,-Jade)
+- latex
 - [Markdown](https://github.com/rafamadriz/friendly-snippets/wiki/Markdown)
+- norg
+- org
+- plantuml
+- rmarkdown
+
+#### Programming Languages 
+
+- [C](https://github.com/rafamadriz/friendly-snippets/wiki/C)
+- Cobol
+- Cpp
+- Csharp
+- Dart
+- eElixir
+- Elixir
+- Erb
+- Erlang
+- Fennel
+- Fortran
+- Gitcommit
+- Global
+- Glsl
+- Go
+- Haskell
+- Java
+- [Javascript, Typescript, Javascriptreact, Typescriptreact](https://github.com/rafamadriz/friendly-snippets/wiki/Javascript,-Typescript,-Javascriptreact,-Typescriptreact)
+- Julia
+- Kotlin
+- Kubernetes
+- Liquid
+- Lua
+- Make
+- Mint
+- Objc
+- Php
+- [Python](https://github.com/rafamadriz/friendly-snippets/wiki/Python)
+- Quarto
+- R
+- Rescript
+- Ruby
+- Rust
+- Scala
+- Shell
+- Solidity
+- Sql
+- Swift
+- Verilog
+
+#### Frameworks
+- Django
+- EJS
+- Flutter
+- Jekyll
+- Rails
+- Svelte
+- [Vue](https://github.com/rafamadriz/friendly-snippets/wiki/Vue)
+
+##### Game Engine Specific
+
+- Godot (gdscript)
+- Unreal Engine
