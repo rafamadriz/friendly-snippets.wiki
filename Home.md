@@ -4,16 +4,19 @@ Snippets collection for a set of different programming languages for faster deve
 
 ### Snippets list:
 
+- Global
+
 #### Markup Languages
 
 - [CSS, Sass, Less, Stylus](https://github.com/rafamadriz/friendly-snippets/wiki/CSS,-Sass,-Less,-Stylus)
+- Gitcommit
 - [HTML, Pug, Jade](https://github.com/rafamadriz/friendly-snippets/wiki/HTML,-Pug,-Jade)
-- latex
+- Latex
 - [Markdown](https://github.com/rafamadriz/friendly-snippets/wiki/Markdown)
-- norg
-- org
-- plantuml
-- rmarkdown
+- Norg
+- Org
+- Plantuml
+- RMarkdown
 
 #### Programming Languages 
 
@@ -28,8 +31,6 @@ Snippets collection for a set of different programming languages for faster deve
 - Erlang
 - Fennel
 - Fortran
-- Gitcommit
-- Global
 - Glsl
 - Go
 - Haskell
