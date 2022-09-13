@@ -4,6 +4,8 @@ Snippets collection for a set of different programming languages for faster deve
 
 ### Snippets list:
 
+As the snippets get individual pages, we will update this list to redirect to them :sunglasses: 
+
 - Global
 
 #### Markup Languages
