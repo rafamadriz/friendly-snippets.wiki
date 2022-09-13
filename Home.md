@@ -73,3 +73,12 @@ As the snippets get individual pages, we will update this list to redirect to th
 
 - Godot (gdscript)
 - Unreal Engine
+
+
+## Extending Snippets
+
+Below is an example of extending snippets, in particular making JavaScript React available for JavaScript files: 
+
+Note: This is neovim v0.7  and uses `nvim-cmp` with `luasnip`
+
+![image](https://user-images.githubusercontent.com/56930510/168412122-42d5d0dd-9274-428b-b9b0-de3891431aed.png)
