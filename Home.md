@@ -40,7 +40,6 @@ As the snippets get individual pages, we will update this list to redirect to th
 - [Javascript, Typescript, Javascriptreact, Typescriptreact](https://github.com/rafamadriz/friendly-snippets/wiki/Javascript,-Typescript,-Javascriptreact,-Typescriptreact)
 - Julia
 - Kotlin
-- Kubernetes
 - Liquid
 - Lua
 - Make
@@ -62,14 +61,15 @@ As the snippets get individual pages, we will update this list to redirect to th
 
 #### Frameworks
 - Django
+- Docker
+- Docker Compose
 - EJS
 - Flutter
 - Jekyll
+- Kubernetes
 - Rails
 - Svelte
 - [Vue](https://github.com/rafamadriz/friendly-snippets/wiki/Vue)
-- Docker
-- Docker Compose
 
 ##### Game Engines
 
