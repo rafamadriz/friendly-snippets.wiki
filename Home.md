@@ -68,6 +68,8 @@ As the snippets get individual pages, we will update this list to redirect to th
 - Rails
 - Svelte
 - [Vue](https://github.com/rafamadriz/friendly-snippets/wiki/Vue)
+- Docker
+- Docker Compose
 
 ##### Game Engine Specific
 
@@ -82,3 +84,5 @@ Below is an example of extending snippets, in particular making JavaScript React
 Note: This is neovim v0.7  and uses `nvim-cmp` with `luasnip`
 
 ![image](https://user-images.githubusercontent.com/56930510/168412122-42d5d0dd-9274-428b-b9b0-de3891431aed.png)
+
+For more specific implementations, see your snippet engines documentation. 
