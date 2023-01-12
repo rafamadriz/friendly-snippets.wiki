@@ -81,8 +81,10 @@ As the snippets get individual pages, we will update this list to redirect to th
 
 Below is an example of extending snippets, in particular making JavaScript React available for JavaScript files: 
 
-Note: This is neovim v0.7  and uses `nvim-cmp` with `luasnip`
+Note: This example uses `nvim-cmp` with `Luasnip`
 
-![image](https://user-images.githubusercontent.com/56930510/168412122-42d5d0dd-9274-428b-b9b0-de3891431aed.png)
+```lua
+require("luasnip").filetype_extend("typescript", { "javascript" })
+```
 
 For more specific implementations, see your snippet engines documentation. 
