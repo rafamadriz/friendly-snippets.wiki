@@ -1,6 +1,6 @@
 Welcome to the friendly-snippets wiki!
 
-Snippets collection for a set of different programming languages for faster development. This repository has been forked from a couple of VSCode Snippets extensions.
+Snippets collection for a set of different programming languages for faster development. This repository has been forked from a couple of VSCode Snippets extensions in addition to individual developers contributions.
 
 ### Snippets list:
 
@@ -88,3 +88,42 @@ require("luasnip").filetype_extend("typescript", { "javascript" })
 ```
 
 For more specific implementations, see your snippet engines documentation. 
+
+### Extending via lazy.nvim
+
+```lua
+
+-- Snippet Courtesy of @Zeioth, 
+
+{
+  "L3MON4D3/LuaSnip",
+  build = vim.fn.has "win32" ~= 0
+      and "echo 'NOTE: jsregexp is optional, so not a big deal if it fails to build\n'; make install_jsregexp"
+    or nil,
+  dependencies = {
+    "zeioth/friendly-snippets", -- change to rafamadriz once all is merged
+    "benfowler/telescope-luasnip.nvim",
+  },
+  config = function(_, opts)
+    if opts then require("luasnip").config.setup(opts) end
+    vim.tbl_map(
+      function(type) require("luasnip.loaders.from_" .. type).lazy_load() end,
+      { "vscode", "snipmate", "lua" }
+    )
+    -- friendly-snippets - enable standardized comments snippets
+      require("luasnip").filetype_extend("typescript", { "tsdoc" })
+      require("luasnip").filetype_extend("javascript", { "jsdoc" })
+      require("luasnip").filetype_extend("lua", { "luadoc" })
+      require("luasnip").filetype_extend("python", { "pydoc" })
+      require("luasnip").filetype_extend("rust", { "rustdoc" })
+      require("luasnip").filetype_extend("cs", { "csharpdoc" })
+      require("luasnip").filetype_extend("java", { "javadoc" })
+      require("luasnip").filetype_extend("c", { "cdoc" })
+      require("luasnip").filetype_extend("cpp", { "cppdoc" })
+      require("luasnip").filetype_extend("php", { "phpdoc" })
+      require("luasnip").filetype_extend("kotlin", { "kdoc" })
+      require("luasnip").filetype_extend("ruby", { "rdoc" })
+      require("luasnip").filetype_extend("sh", { "shelldoc" })
+  end,
+},
+```
