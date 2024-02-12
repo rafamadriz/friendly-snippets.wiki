@@ -1,3 +1,5 @@
+The details of the following page were initially written by [@OneMiss](https://github.com/0neMiss)
+
 **NOTE**: this list may not show all snippets included with this repository. To view the most up-to-date listing, check the snippets file (here)[https://github.com/rafamadriz/friendly-snippets/blob/main/snippets/sql.json].
 
 #### `createt` Create Regular Table
